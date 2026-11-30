@@ -1,0 +1,17 @@
+{
+  "name": "braintech-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sitio público de BrainTech. Gatsby toma el contenido desde WordPress.",
+  "scripts": {
+    "develop": "gatsby develop -H 127.0.0.1 -p 8000",
+    "build": "gatsby build",
+    "serve": "gatsby serve -H 127.0.0.1 -p 8000",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "gatsby": "^5.14.5",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  }
+}

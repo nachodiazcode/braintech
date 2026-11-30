@@ -1,0 +1,8 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix web run develop",
+    "build": "npm --prefix web run build",
+    "wp:setup": "bash scripts/setup-wordpress.sh"
+  }
+}

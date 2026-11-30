@@ -1,0 +1,9 @@
+web/node_modules
+web/.cache
+web/public
+web/.env
+web/.env.development
+web/.env.local
+wordpress
+.netlify
+.DS_Store

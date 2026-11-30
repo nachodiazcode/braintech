@@ -1,0 +1,477 @@
+{
+  "settings": {
+    "email": "contacto@braintech.lat",
+    "phoneDisplay": "+56 9 3904 2370",
+    "whatsapp": "56939042370",
+    "whatsappCursos": "56949647862",
+    "city": "Santiago de Chile",
+    "heroEyebrow": "Diseño, software y agilidad · Santiago de Chile",
+    "heroTitleA": "Tu equipo, o tu sitio.",
+    "heroTitleB": "Hablas con quien",
+    "heroAccent": "lo hace.",
+    "heroLead": "Somos una consultora. Sumamos un equipo senior a tu organización, o armamos tu sitio con alcance, plazo y costo por escrito antes de empezar.",
+    "gatsbyUrl": "http://127.0.0.1:8000"
+  },
+  "projects": [
+    {
+      "slug": "bancoestado-whatsapp",
+      "title": "Atención por WhatsApp conectada a Salesforce",
+      "client": "BancoEstado Corredora de Seguros",
+      "category": "Integración",
+      "summary": "Integramos WhatsApp Business API con Salesforce para que cada conversación llegue al ejecutivo correcto, con la información del cliente a la vista y sin copiar datos entre sistemas.",
+      "chips": [
+        "WhatsApp Business API",
+        "Salesforce",
+        "Flujos de atención"
+      ],
+      "layout": "big",
+      "delay": "",
+      "home": true,
+      "position": 0,
+      "visualStyle": ""
+    },
+    {
+      "slug": "urbanuz-flotas",
+      "title": "Plataforma para gestionar flotas de vehículos",
+      "client": "Urbanuz",
+      "category": "Producto SaaS",
+      "summary": "Diseñamos y desarrollamos una plataforma SaaS para administrar, rastrear y optimizar la operación de flotas desde un solo panel, pensada para quienes la usan todos los días en terreno y en oficina.",
+      "chips": [
+        "Diseño de producto",
+        "Desarrollo SaaS",
+        "Geolocalización"
+      ],
+      "layout": "big",
+      "delay": ".1s",
+      "home": true,
+      "position": 1,
+      "visualStyle": ""
+    },
+    {
+      "slug": "zurich-agilidad",
+      "title": "Hoja de ruta ágil a nueve meses",
+      "client": "Zurich",
+      "category": "Consultoría ágil",
+      "summary": "Construimos con el equipo una estrategia de adopción por etapas para ordenar procesos internos y alinear a las áreas clave en torno a prioridades comunes.",
+      "chips": [],
+      "layout": "card",
+      "delay": "",
+      "home": false,
+      "position": 2,
+      "visualStyle": ""
+    },
+    {
+      "slug": "estudio-seguro",
+      "title": "Cobranza y renovación de pólizas",
+      "client": "Estudio Seguro",
+      "category": "Procesos y producto",
+      "summary": "Optimizamos el ciclo de cobro y renovación para reducir pasos manuales y dar visibilidad sobre el estado de cada póliza, cuidando la sostenibilidad de la operación.",
+      "chips": [],
+      "layout": "card",
+      "delay": ".1s",
+      "home": false,
+      "position": 3,
+      "visualStyle": ""
+    },
+    {
+      "slug": "usach-medicina",
+      "title": "Gestión académica y comunicación de la facultad",
+      "client": "USACH · Facultad de Medicina",
+      "category": "Plataforma web",
+      "summary": "Diseño y desarrollo de una solución web para ordenar la gestión académica y la comunicación interna entre docentes, estudiantes y administración.",
+      "chips": [],
+      "layout": "card",
+      "delay": ".2s",
+      "home": false,
+      "position": 4,
+      "visualStyle": ""
+    },
+    {
+      "slug": "4axis-talento",
+      "title": "Reclutamiento de perfiles técnicos senior",
+      "client": "4Axis",
+      "category": "Talento TI",
+      "summary": "Ordenamos y aceleramos la atracción de talento técnico de alto nivel, con evaluaciones que consideran tanto las habilidades como la forma de trabajar en equipo.",
+      "chips": [],
+      "layout": "big",
+      "delay": "",
+      "home": false,
+      "position": 5,
+      "visualStyle": "aspect-ratio:16/7"
+    }
+  ],
+  "courses": [
+    {
+      "courseId": 1,
+      "title": "Scrum Master Certified & Agile Coaching",
+      "category": "Agilidad & Scrum",
+      "categoryKey": "agilidad",
+      "label": "Agilidad & Scrum",
+      "duration": "24 horas académicas (Online en vivo)",
+      "hours": "24 hrs",
+      "badge": "Certificación Internacional",
+      "summary": "Domina la facilitación ágil, resolución de bloqueos y remoción de impedimentos organizacionales. Forma equipos autónomos con alto valor de entrega continuo.",
+      "description": "Formación integral para liderar equipos ágiles con éxito. Aprende técnicas avanzadas de facilitación, coaching de equipos, dinámicas de retrospectivas efectivas y cómo remover impedimentos sistemáticos en organizaciones tradicionales o en transformación.",
+      "bullets": [
+        "Framework Scrum 2020 & Dinámicas de Sprint",
+        "Métricas de flujo: Velocity, Burndown y CFD",
+        "Preparación para Examen de Certificación Internacional"
+      ],
+      "modules": [
+        "Módulo 1: Mentalidad Ágil, Manifiesto y Evolución de Scrum (Guía 2020).",
+        "Módulo 2: Responsabilidades del Scrum Master vs Agile Coach.",
+        "Módulo 3: Eventos Ágiles de Alto Impacto (Sprint Planning, Daily, Review, Retrospective).",
+        "Módulo 4: Métricas de Flujo y Predictibilidad (Velocity, Burndown, Throughput, CFD).",
+        "Módulo 5: Gestión de Conflictos, Psicología de Equipo y Liderazgo Servicial.",
+        "Módulo 6: Simulacro y Preparación para el Examen de Certificación Internacional."
+      ],
+      "target": "Scrum Masters, Tech Leads, Jefes de Proyecto, Product Owners y profesionales interesados en liderar la transformación ágil.",
+      "prerequisites": "Conocimientos generales sobre desarrollo de software o gestión de proyectos.",
+      "whatsappText": "Hola, deseo información detallada y fechas del curso Scrum Master Certified & Agile Coaching",
+      "keywords": "scrum master agile coach certificacion facilitacion kanban retrospectivas sprints",
+      "accent": "orange",
+      "position": 0
+    },
+    {
+      "courseId": 2,
+      "title": "SAFe® 6.0: Leading SAFe (SAFe Agilist)",
+      "category": "Agilidad & Scrum",
+      "categoryKey": "agilidad",
+      "label": "Agilidad & Scrum",
+      "duration": "16 horas (Online en vivo / In-Company)",
+      "hours": "16 hrs",
+      "badge": "Certificación Oficial Scaled Agile",
+      "summary": "Escala los principios Lean-Agile a nivel corporativo. Aprende a coordinar Agile Release Trains (ARTs) y liderar eventos de PI Planning masivos y sincronizados.",
+      "description": "Lidera la agilidad a escala en grandes corporaciones. Aprende cómo alinear múltiples equipos ágiles en torno a objetivos de negocio comunes mediante Agile Release Trains (ARTs) y eventos de PI Planning sincronizados.",
+      "bullets": [
+        "Fundamentos de Business Agility y Lean Enterprise",
+        "Facilitación de PI Planning y Release on Demand",
+        "Incluye membresía y examen oficial Scaled Agile"
+      ],
+      "modules": [
+        "Módulo 1: Introducción a Scaled Agile Framework (SAFe 6.0) y Business Agility.",
+        "Módulo 2: Adopción de la Mentalidad Lean-Agile y Principios SAFe.",
+        "Módulo 3: Creación y Lanzamiento de Agile Release Trains (ARTs).",
+        "Módulo 4: Simulación Completa de PI (Program Increment) Planning.",
+        "Módulo 5: Entrega Continua con DevOps y Release on Demand.",
+        "Módulo 6: Lean Portfolio Management y Gobernanza Ágil."
+      ],
+      "target": "Líderes de Transformación, Gerentes TI, Agile Coaches, Release Train Engineers (RTE) y Arquitectos de Empresa.",
+      "prerequisites": "Experiencia mínima de 1 año en Scrum o metodologías ágiles.",
+      "whatsappText": "Hola, deseo información detallada sobre la certificación oficial SAFe 6.0 Leading SAFe",
+      "keywords": "safe scaled agile pi planning release trains art lean portfolio agilist",
+      "accent": "pink",
+      "position": 1
+    },
+    {
+      "courseId": 3,
+      "title": "Product Owner & Agile Product Management",
+      "category": "Gestión de Producto",
+      "categoryKey": "producto",
+      "label": "Gestión de Producto",
+      "duration": "20 horas académicas (Online en vivo)",
+      "hours": "20 hrs",
+      "badge": "Certificación de Competencias",
+      "summary": "Conecta la estrategia corporativa con el delivery tecnológico. Diseña User Story Maps, refina backlogs de alto impacto y valida hipótesis con métricas y OKRs.",
+      "description": "Aprende a transformar requerimientos ambiguos en productos digitales exitosos. Conecta la visión comercial de la compañía con el delivery técnico mediante técnicas de Discovery continuo, priorización de valor y alineación estratégica.",
+      "bullets": [
+        "Product Discovery & Validación de Hipótesis",
+        "Priorización con WSJF, MoSCoW y RICE",
+        "Alineación con OKRs y Value Stream Management"
+      ],
+      "modules": [
+        "Módulo 1: Rol del Product Owner en el siglo XXI vs Product Manager tradicional.",
+        "Módulo 2: Product Discovery: Design Thinking, Lean Inception y Prototipado rápido.",
+        "Módulo 3: User Story Mapping, Splitting de Historias y Criterios de Aceptación.",
+        "Módulo 4: Priorización Avanzada: WSJF, Kano, MoSCoW y RICE Score.",
+        "Módulo 5: Medición de Éxito: OKRs, North Star Metric y Value Stream Mapping.",
+        "Módulo 6: Gestión de Stakeholders y Negociación de Deuda Técnica."
+      ],
+      "target": "Product Owners, Analistas de Negocio, Product Managers y Líderes que definen el rumbo del producto.",
+      "prerequisites": "Conocimientos básicos de Scrum.",
+      "whatsappText": "Hola, deseo información sobre el curso Product Owner & Agile Product Management",
+      "keywords": "product owner po product manager backlog user stories okr valor cliente",
+      "accent": "cyan",
+      "position": 2
+    },
+    {
+      "courseId": 4,
+      "title": "Kanban System Design (KSD / KMP I)",
+      "category": "Agilidad & Scrum",
+      "categoryKey": "agilidad",
+      "label": "Agilidad & Scrum",
+      "duration": "16 horas académicas (Online en vivo)",
+      "hours": "16 hrs",
+      "badge": "Acreditación Método Kanban",
+      "summary": "Optimiza el flujo de valor eliminando cuellos de botella y sobrecarga. Diseña tableros Kanban profesionales mediante el enfoque sistémico STATIK.",
+      "description": "Optimiza la entrega de tus servicios visualizando el trabajo, limitando el trabajo en curso (WIP) y gestionando cuellos de botella para reducir el tiempo de ciclo (Lead Time) de tus iniciativas.",
+      "bullets": [
+        "Límites WIP (Work in Progress) y Ley de Little",
+        "Gestión de clases de servicio y SLA / SLE",
+        "Diseño paso a paso con el método STATIK"
+      ],
+      "modules": [
+        "Módulo 1: Principios y Prácticas Fundamentales del Método Kanban.",
+        "Módulo 2: Pensamiento Sistémico y Enfoque STATIK paso a paso.",
+        "Módulo 3: Diseño de Tableros Kanban de Alta Complejidad y Flujos Multinivel.",
+        "Módulo 4: Clases de Servicio, Políticas Explícitas y Acuerdos de Servicio (SLA/SLE).",
+        "Módulo 5: Métricas de Flujo: Lead Time, Cycle Time, Throughput y Diagramas CFD.",
+        "Módulo 6: Cadencias Kanban y Mecanismos de Mejora Continua (Kaizen)."
+      ],
+      "target": "Líderes de soporte, operaciones TI, Tech Leads y jefes de desarrollo que requieran predecibilidad sin la rigidez de sprints fijos.",
+      "prerequisites": "Ninguno específico.",
+      "whatsappText": "Hola, deseo cotizar el curso Kanban System Design KSD",
+      "keywords": "kanban system design ksd kmp wip cuellos de botella flujo statik",
+      "accent": "orange",
+      "position": 3
+    },
+    {
+      "courseId": 5,
+      "title": "TDD, Clean Code & Refactoring Hands-On",
+      "category": "Ingeniería de Software",
+      "categoryKey": "software",
+      "label": "Ingeniería de Software",
+      "duration": "32 horas (Taller 100% Práctico de Código)",
+      "hours": "32 hrs",
+      "badge": "Especialización Práctica",
+      "summary": "Eleva drásticamente la calidad y mantenibilidad de tu código. Aprende Test-Driven Development, principios SOLID y técnicas seguras para refactorizar código legacy.",
+      "description": "Deja atrás los errores en producción y el miedo a modificar código antiguo. Aprende desarrollo guiado por pruebas (TDD), principios SOLID reales, patrones de diseño limpios y técnicas de refactorización segura.",
+      "bullets": [
+        "Ciclo Red-Green-Refactor y Katas de desarrollo",
+        "Principios SOLID aplicados a arquitecturas modernas",
+        "Refactorización de deuda técnica sin riesgos"
+      ],
+      "modules": [
+        "Módulo 1: Fundamentos de Test-Driven Development (Ciclo Red-Green-Refactor).",
+        "Módulo 2: Principios SOLID y Clean Code en aplicaciones reales.",
+        "Módulo 3: Test Doubles: Mocks, Stubs, Spies y Fakes sin sobrediseñar.",
+        "Módulo 4: Técnicas de Refactoring: Identificación de Code Smells y Extracciones seguras.",
+        "Módulo 5: Estrategias para domar y testear Código Legacy sin romper funcionalidad.",
+        "Módulo 6: Pair Programming y Code Reviews efectivos en equipos ágiles."
+      ],
+      "target": "Desarrolladores Frontend y Backend, Software Engineers, Tech Leads y QA Automation.",
+      "prerequisites": "Experiencia programando en algún lenguaje (JavaScript/TypeScript, Java, Python, C# o Go).",
+      "whatsappText": "Hola, me interesa el temario detallado de TDD, Clean Code & Refactoring",
+      "keywords": "tdd test driven development clean code solid refactoring unit test unitarias",
+      "accent": "pink",
+      "position": 4
+    },
+    {
+      "courseId": 6,
+      "title": "Arquitectura de Microservicios & Event-Driven",
+      "category": "Ingeniería de Software",
+      "categoryKey": "software",
+      "label": "Ingeniería de Software",
+      "duration": "30 horas (Online en vivo)",
+      "hours": "30 hrs",
+      "badge": "Arquitectura Avanzada",
+      "summary": "Diseña sistemas altamente distribuidos y desacoplados. Aplica Domain-Driven Design (DDD), arquitecturas guiadas por eventos y patrones Saga para transacciones distribuidas.",
+      "description": "Aprende a descomponer monolitos y construir arquitecturas distribuidas, escalables y resilientes utilizando Domain-Driven Design (DDD), mensajería con Kafka y patrones de coherencia eventual.",
+      "bullets": [
+        "Bounded Contexts y Modelado Estratégico DDD",
+        "Eventos Asíncronos con Apache Kafka & Broker Messaging",
+        "Patrones Saga, CQRS y Outbox Pattern"
+      ],
+      "modules": [
+        "Módulo 1: De Monolitos a Microservicios: Cuándo, por qué y cómo migrar.",
+        "Módulo 2: Domain-Driven Design (DDD): Bounded Contexts, Agregados y Entidades.",
+        "Módulo 3: Comunicación Asíncrona & Event-Driven con Apache Kafka y RabbitMQ.",
+        "Módulo 4: Manejo de Transacciones Distribuidas: Patrón Saga (Orquestación vs Coreografía).",
+        "Módulo 5: CQRS (Command Query Responsibility Segregation) y Event Sourcing.",
+        "Módulo 6: Observabilidad en Microservicios: OpenTelemetry, Tracing distribuido y Logging."
+      ],
+      "target": "Arquitectos de Software, Tech Leads y Desarrolladores Senior.",
+      "prerequisites": "Experiencia en desarrollo backend y arquitecturas web.",
+      "whatsappText": "Hola, deseo información sobre el curso de Arquitectura de Microservicios & Event-Driven",
+      "keywords": "microservicios event driven ddd domain driven design kafka rabbitmq saga cqrs",
+      "accent": "pink",
+      "position": 5
+    },
+    {
+      "courseId": 7,
+      "title": "DevOps Practitioner & Kubernetes en Producción",
+      "category": "DevOps & Cloud",
+      "categoryKey": "devops",
+      "label": "DevOps & Cloud",
+      "duration": "28 horas (Laboratorios Prácticos)",
+      "hours": "28 hrs",
+      "badge": "Hands-on Lab Certificate",
+      "summary": "Construye pipelines de integración y entrega continua (CI/CD) automatizados. Empaqueta servicios en Docker y orquestación resiliente en clústeres Kubernetes.",
+      "description": "Acelera el ciclo de entrega de tus soluciones. Domina Docker, empaquetado de microservicios, construcción de pipelines CI/CD automatizados y orquestación con Kubernetes.",
+      "bullets": [
+        "Contenerización optimizada multicapa con Docker",
+        "Pipelines CI/CD con GitHub Actions y pruebas automatizadas",
+        "Deployments, Services, Ingress y ConfigMaps en Kubernetes"
+      ],
+      "modules": [
+        "Módulo 1: Filosofía DevOps, Métricas DORA y Automatización de Procesos.",
+        "Módulo 2: Contenedores con Docker: Optimización, Multi-stage builds y Seguridad.",
+        "Módulo 3: Pipelines CI/CD con GitHub Actions y GitLab CI.",
+        "Módulo 4: Arquitectura de Kubernetes: Pods, Deployments, Services e Ingress.",
+        "Módulo 5: Configuración de Clústeres, Helm Charts y GitOps con ArgoCD.",
+        "Módulo 6: Monitoreo y Alertas en Clústeres con Prometheus y Grafana."
+      ],
+      "target": "Ingenieros DevOps, SysAdmins, Desarrolladores y Líderes de Infraestructura.",
+      "prerequisites": "Conocimientos de Linux y línea de comandos básica.",
+      "whatsappText": "Hola, deseo información sobre el curso DevOps Practitioner & Kubernetes",
+      "keywords": "devops cicd docker kubernetes k8s github actions gitops pipelines conteneodres",
+      "accent": "cyan",
+      "position": 6
+    },
+    {
+      "courseId": 8,
+      "title": "Cloud Architecture & FinOps (AWS / Azure)",
+      "category": "DevOps & Cloud",
+      "categoryKey": "devops",
+      "label": "DevOps & Cloud",
+      "duration": "32 horas académicas",
+      "hours": "32 hrs",
+      "badge": "Preparación Certificación Cloud",
+      "summary": "Diseña infraestructuras en la nube escalables, seguras y rentables. Domina Infraestructura como Código (IaC con Terraform) y optimización de costes cloud con FinOps.",
+      "description": "Diseña arquitecturas en la nube de alta disponibilidad, seguridad por capas y optimización financiera con prácticas FinOps para evitar sobrecostos descontrolados.",
+      "bullets": [
+        "Pilares del Well-Architected Framework",
+        "Infraestructura declarativa con Terraform",
+        "Cultura FinOps: Visibilidad y reducción de gasto en la nube"
+      ],
+      "modules": [
+        "Módulo 1: Well-Architected Framework: Alta disponibilidad, resiliencia y DR.",
+        "Módulo 2: Infraestructura como Código (IaC) con Terraform y módulos reusables.",
+        "Módulo 3: Redes Virtuales (VPC, Subnets, Gateways) y Seguridad Zero-Trust.",
+        "Módulo 4: Arquitecturas Serverless y Contenedores Gestionados (ECS/EKS/AKS).",
+        "Módulo 5: Cultura FinOps: Asignación de Costos, Tagging y Reserved Instances.",
+        "Módulo 6: Gobernanza, Compliance y Auditoría de Seguridad en la Nube."
+      ],
+      "target": "Cloud Engineers, Arquitectos TI, Ingenieros de Seguridad y Líderes de Operaciones.",
+      "prerequisites": "Nociones básicas de Cloud Computing (AWS o Azure).",
+      "whatsappText": "Hola, me interesa el curso de Cloud Architecture & FinOps",
+      "keywords": "cloud aws azure terraform iac finops costos nube arquitectura seguridad",
+      "accent": "cyan",
+      "position": 7
+    },
+    {
+      "courseId": 9,
+      "title": "IA Generativa & Agentes Autónomos para Desarrolladores",
+      "category": "IA para Equipos TI",
+      "categoryKey": "ia",
+      "label": "Nuevo • Alta Demanda",
+      "duration": "24 horas (Hands-on con IA)",
+      "hours": "24 hrs",
+      "badge": "Vanguardia Tecnológica",
+      "summary": "Multiplica por 3x tu productividad de desarrollo. Aprende técnicas avanzadas de Prompt Engineering para código, uso de Copilot/Cursor y creación de agentes autónomos.",
+      "description": "Integra modelos de lenguaje e inteligencia artificial directamente en tu flujo de trabajo de programación. Automatiza tests, genera código seguro y crea agentes autónomos para tareas complejas.",
+      "bullets": [
+        "Prompt Engineering & Context Windows para desarrollo",
+        "Construcción de Agentes Autónomos con LLMs & APIs",
+        "Generación de tests unitarios, documentación y code review"
+      ],
+      "modules": [
+        "Módulo 1: Ecosistema de IA para Desarrolladores (Copilot, Cursor, LLMs abiertos y propietarios).",
+        "Módulo 2: Prompt Engineering Avanzado para Código: Few-shot, Chain-of-Thought y Context Windows.",
+        "Módulo 3: Generación Automática de Tests Unitarios, E2E y Documentación Técnica.",
+        "Módulo 4: Integración de APIs de IA (Gemini, Claude, OpenAI) en aplicaciones web y backend.",
+        "Módulo 5: Arquitectura de Agentes Autónomos: Tool Calling, Memory y MCP (Model Context Protocol).",
+        "Módulo 6: Seguridad, Privacidad de Datos y Propiedad Intelectual en Código asistido por IA."
+      ],
+      "target": "Desarrolladores de Software, QA Engineers, Tech Leads y apasionados de la tecnología.",
+      "prerequisites": "Conocimientos de programación en cualquier lenguaje.",
+      "whatsappText": "Hola, deseo información sobre el curso IA Generativa & Agentes para Desarrolladores",
+      "keywords": "ia inteligencia artificial agentes copilot cursor prompt engineering llm developers dev",
+      "accent": "orange",
+      "position": 8
+    },
+    {
+      "courseId": 10,
+      "title": "Métricas Ágiles & Data Analytics con IA para Líderes TI",
+      "category": "IA para Equipos TI",
+      "categoryKey": "ia",
+      "label": "IA para Equipos TI",
+      "duration": "16 horas académicas",
+      "hours": "16 hrs",
+      "badge": "Liderazgo Basado en Datos",
+      "summary": "Toma decisiones estratégicas fundamentadas en datos reales. Implementa simulaciones predictivas Monte Carlo y dashboards automatizados con IA para prever entregas con certeza.",
+      "description": "Abandona las estimaciones intuitivas y utiliza la analítica predictiva. Aprende a aplicar simulaciones probabilísticas Monte Carlo y dashboards con IA para pronosticar entregas con precisión científica.",
+      "bullets": [
+        "Throughput, Cycle Time y Previsiones Probabilísticas",
+        "Simulación Monte Carlo para fechas de entrega reales",
+        "Detección predictiva de cuellos de botella con Machine Learning"
+      ],
+      "modules": [
+        "Módulo 1: Por qué fallan las estimaciones tradicionales (Story Points vs Flujo Real).",
+        "Módulo 2: Las 4 Métricas Clave de Flujo: Throughput, Cycle Time, WIP y Work Item Age.",
+        "Módulo 3: Previsiones Probabilísticas con Simulación Monte Carlo paso a paso.",
+        "Módulo 4: Dashboards Automatizados con IA y Análisis Predictivo de Tendencias.",
+        "Módulo 5: Cómo Comunicar Fechas de Entrega con Certeza a la Alta Dirección.",
+        "Módulo 6: Detección Temprana de Bloqueos y Cuellos de Botella con Algoritmos de Machine Learning."
+      ],
+      "target": "Agile Coaches, Scrum Masters, Gerentes de TI, CTOs y Directores de Proyecto.",
+      "prerequisites": "Conocimientos de gestión ágil.",
+      "whatsappText": "Hola, deseo información sobre el curso Métricas Ágiles & Analítica con IA",
+      "keywords": "metricas agiles analitica predictive monte carlo dashboards data driven lideres agiles",
+      "accent": "cyan",
+      "position": 9
+    }
+  ],
+  "faqs": [
+    {
+      "question": "BrainTech es una consultora nueva. ¿Por qué confiarles un proyecto?",
+      "answer": "Es una pregunta justa. La marca es nueva, pero el equipo no: venimos de proyectos en seguros, banca, retail y educación. Para reducir el riesgo proponemos partir con una etapa acotada de dos a cuatro semanas, con entregables concretos. Si al cierre no te convence cómo trabajamos, no hay compromiso de continuar.",
+      "grupo": "contacto",
+      "position": 0
+    },
+    {
+      "question": "¿Trabajan con empresas grandes?",
+      "answer": "Sí. Nos adaptamos a los procesos de compras, seguridad de la información y gobierno TI de organizaciones grandes, y firmamos acuerdos de confidencialidad antes de revisar información sensible.",
+      "grupo": "contacto",
+      "position": 1
+    },
+    {
+      "question": "¿Cómo cotizan un proyecto?",
+      "answer": "Después de una primera conversación sin costo enviamos una propuesta con alcance, plazos y valor. Trabajamos a precio cerrado por etapa o con un equipo dedicado mensual, según lo que tenga más sentido para el proyecto.",
+      "grupo": "contacto",
+      "position": 2
+    },
+    {
+      "question": "¿Quién es dueño del código y de los diseños?",
+      "answer": "Tu organización. Trabajamos en tus repositorios y archivos, o los transferimos al cierre de cada etapa, con documentación incluida.",
+      "grupo": "contacto",
+      "position": 3
+    },
+    {
+      "question": "¿Pueden sumarse a un equipo que ya existe?",
+      "answer": "Sí. Podemos aportar diseño, desarrollo o facilitación ágil dentro de tu equipo, con tus herramientas y tus ritmos de trabajo.",
+      "grupo": "contacto",
+      "position": 4
+    },
+    {
+      "question": "¿Cuándo se ve el primer resultado?",
+      "answer": "En la primera o segunda semana hay algo concreto para revisar: un diagnóstico, un prototipo o un plan. En desarrollo mostramos software funcionando al cierre de cada ciclo de dos semanas.",
+      "grupo": "contacto",
+      "position": 5
+    },
+    {
+      "question": "¿Los cursos entregan certificación oficial?",
+      "answer": "Sí. Todos nuestros programas incluyen certificado de aprobación emitido por BrainTech Consulting con verificación digital y carga de horas académicas. En cursos como SAFe® y Scrum Master, se incluye la preparación completa para el examen oficial internacional.",
+      "grupo": "cursos",
+      "position": 0
+    },
+    {
+      "question": "¿Se pueden pagar mediante Franquicia SENCE en Chile?",
+      "answer": "Sí, contamos con código SENCE para programas corporativos a través de convenios con OTIC/OTEC autorizados en Chile, permitiendo a las empresas deducir el costo de la capacitación de sus impuestos corporativos.",
+      "grupo": "cursos",
+      "position": 1
+    },
+    {
+      "question": "¿Qué ocurre si falto a una sesión en vivo?",
+      "answer": "Todas las clases en vivo son grabadas en alta definición y puestas a disposición de los alumnos al día siguiente en el portal privado del curso, junto a los repositorios de código, plantillas y diapositivas de cada módulo.",
+      "grupo": "cursos",
+      "position": 2
+    },
+    {
+      "question": "¿Cuáles son las formas de pago disponibles?",
+      "answer": "Aceptamos transferencia bancaria, tarjetas de crédito/débito en cuotas, facturación electrónica para empresas a 30 días, órdenes de compra y pagos internacionales vía PayPal o transferencia Swift.",
+      "grupo": "cursos",
+      "position": 3
+    }
+  ]
+}
